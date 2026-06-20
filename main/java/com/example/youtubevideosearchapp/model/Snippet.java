@@ -1,0 +1,22 @@
+package com.example.youtubevideosearchapp.model;
+
+public class Snippet {
+
+    private String title;
+
+    private String description;
+
+    private Thumbnails thumbnails;
+
+    public String getTitle() {
+        return title;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public Thumbnails getThumbnails() {
+        return thumbnails;
+    }
+}
